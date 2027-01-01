@@ -21,6 +21,7 @@ Six sizes: small, body, lead, sub-heading, heading, name.
 ## Layout
 Six short pages: Home, Work, Projects, Skills, About, Contact. Each has its own solid colour and one picture that carries the content. On a laptop each fits in one window; add a page or cut text before letting one scroll.
 Scrolling past the end of a page opens the next one in menu order (`pages.js`); the footer on each page also links to the pages before and after it. Contact, the end of the site, has the full footer.
+Browsers keep `styles.css` and the scripts for 4 hours. When one changes, raise `?v=2` in every page, or returning visitors get the new page with the old styles.
 The header and footer are copied into each page, so change it in all of them (Home leaves out the name and the Resume link, which it already shows).
 Spacing steps: 4, 8, 12, 16, 24, 32, 48. Corners: 3px on controls, square elsewhere.
 
