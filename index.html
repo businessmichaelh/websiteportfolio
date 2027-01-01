@@ -3,331 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Michael Herrera — IT Infrastructure & Cybersecurity</title>
+  <title>Michael Herrera, Lead Server Technician in Dallas</title>
+  <meta name="description" content="Michael Herrera is a Lead Server Technician in Dallas, Texas, working on NVIDIA AI servers, with a degree in cyber security management. Work, skills, resume and contact details." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="pages.js"></script>
 </head>
-<body>
+<body class="home">
 
-<!-- Reading Progress Bar -->
-<div id="progress-bar"></div>
+<header>
+  <nav aria-label="Main">
+    <a href="work.html">Work</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
 
-<!-- Nav -->
-<nav>
-  <div class="nav-logo">MH<span>.</span>dev</div>
-  <ul class="nav-links" id="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div class="nav-socials">
-    <a href="https://twitter.com/dark3stVal" target="_blank" title="Twitter/X">𝕏</a>
-    <a href="https://www.linkedin.com/in/michael-herrera-7b13641a0/" target="_blank" title="LinkedIn">in</a>
-  </div>
-  <div class="nav-toggle" id="nav-toggle" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </div>
-</nav>
-
-<!-- Hero -->
-<section id="hero">
-  <div class="hero-glow"></div>
-  <div class="hero-glow2"></div>
-  <div class="hero-grid">
-    <div class="hero-content">
-      <p class="hero-eyebrow">IT Infrastructure & Cybersecurity</p>
-      <h1 class="hero-name">
-        <span class="line1">Michael</span>
-        <span class="line2">Herrera</span>
-      </h1>
-      <p class="hero-title">Lead AI Server Technician // Cybersecurity Management</p>
-      <p class="hero-desc">
-        Building secure infrastructure at scale — from NVIDIA NVL GBL AI servers to web applications. 3+ years in high throughput technical operations, with a passion for engineering solutions that save time and money.
-      </p>
-      <div class="hero-actions">
-        <button class="btn-primary" id="openModal"><span>📄 View Resume</span></button>
-        <a href="#contact" class="btn-outline">Let's Connect</a>
-      </div>
-    </div>
-
-    <!-- Terminal Card -->
-    <div class="hero-terminal">
-      <div class="terminal-bar">
-        <div class="dot dot-r"></div>
-        <div class="dot dot-y"></div>
-        <div class="dot dot-g"></div>
-        <span class="terminal-title">michael@portfolio:~</span>
-      </div>
-      <div class="terminal-body" id="terminal-body">
-        <!-- Typed by scripts.js -->
-      </div>
+<main>
+  <div class="intro">
+    <h1>Michael Herrera</h1>
+    <p class="lead">I validate and deploy NVIDIA AI servers for Dell as Lead Server Technician at SMS InfoComm in Dallas.</p>
+    <p>Open to roles in IT infrastructure, cybersecurity and web development.</p>
+    <div class="actions">
+      <a class="button" href="Michael Herrera 2026.pdf" id="open-resume">View resume</a>
+      <a class="button quiet" href="work.html">See my work</a>
     </div>
   </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- About -->
-<section id="about">
-  <p class="section-label reveal">Profile</p>
-  <h2 class="section-title reveal">About <em>Me</em></h2>
-
-  <div class="about-grid">
-    <div class="about-photo-wrap reveal">
-      <img src="myphoto.png" alt="Michael Herrera" />
-    </div>
-    <div class="about-text reveal">
-      <div class="stat-row">
-        <div class="stat-box">
-          <span class="stat-number">3+</span>
-          <span class="stat-label">Years Experience</span>
-        </div>
-        <div class="stat-box">
-          <span class="stat-number">$15K</span>
-          <span class="stat-label">Cost Saved / Rack</span>
-        </div>
-        <div class="stat-box">
-          <span class="stat-number">40%</span>
-          <span class="stat-label">Throughput Gain</span>
-        </div>
+  <section class="terminal" aria-label="Terminal">
+    <div class="window">
+      <p class="bar">michael@portfolio:~</p>
+      <div id="screen" aria-live="polite">
+        <p class="cmd">cat profile.json</p>
+        <p><b>"role"</b>: "Lead Server Technician"</p>
+        <p><b>"location"</b>: "Dallas, TX"</p>
+        <p><b>"team"</b>: "5 technicians"</p>
+        <p><b>"degree"</b>: "B.B.A. Cyber Security Mgmt"</p>
+        <p class="cmd">uptime --impact</p>
+        <p>~$15K saved/rack | 40% throughput ↑</p>
       </div>
-      <p>
-        I'm a motivated IT Infrastructure Specialist and Cybersecurity Management graduate from Northwood University, currently working as a Lead AI Server Technician at SMS InfoComm, deploying NVIDIA NVL GBL AI servers for Dell.
-      </p>
-      <p>
-        As a former competitive Esports player and team leader, I bring strategic thinking and communication skills forged under pressure. I combine my hands on server experience with a growing foundation in web development bridging the gap between secure infrastructure and user-facing applications.
-      </p>
-      <p>
-        Based in Dallas, TX. Open to opportunities in IT infrastructure, cybersecurity, or web development.
-      </p>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- Experience -->
-<section id="experience">
-  <p class="section-label reveal">Work History</p>
-  <h2 class="section-title reveal">Experience</h2>
-
-  <div class="timeline">
-    <div class="timeline-item reveal">
-      <div class="timeline-meta">
-        <span class="timeline-role">Lead AI Server Technician <span class="highlight-badge">⭐ Acting Team Lead</span></span>
-        <span class="timeline-date">Oct 2025 – Present</span>
-      </div>
-      <div class="timeline-company">SMS InfoComm Corporation Dallas, TX</div>
-      <ul class="timeline-bullets">
-        <li>Orchestrate technical validation and deployment of NVIDIA NVL GBL AI servers precision rack-and-stack, high density cabling, and thermal/liquid cooling inspections.</li>
-        <li>Engineered Bash scripts automating hardware component validation, increasing team testing throughput by <strong style="color:var(--cyan)">40%</strong>.</li>
-        <li>Conducted RCA on network failures; developed SOP preventing unnecessary BF3 SmartNIC replacements saving approx. <strong style="color:var(--gold)">$15,000 per rack</strong> in hardware costs.</li>
-        <li>Coordinate cross functional incident response with Dell, Wistron, and NVIDIA engineers to resolve critical zero day integration issues.</li>
-        <li>Manage 40+ daily technical escalations via ServiceMe; deliver data driven diagnostic reports to the Operations Manager.</li>
-        <li>Help train and mentor new technicians while staying hands on in technical work and troubleshooting.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- Skills -->
-<section id="skills">
-  <p class="section-label reveal">Tech Stack</p>
-  <h2 class="section-title reveal">Expertise</h2>
-
-  <div class="skills-grid">
-    <div class="skill-card reveal" style="--card-accent: #00f5ff;">
-      <div class="skill-card-icon">🖥️</div>
-      <div class="skill-card-title">AI & Server Infrastructure</div>
-      <div class="skill-tags">
-        <span class="tag">NVIDIA NVL-GBL</span>
-        <span class="tag">HGX/NVLink</span>
-        <span class="tag">InfiniBand</span>
-        <span class="tag">iDRAC/IPMI</span>
-        <span class="tag">Redfish</span>
-        <span class="tag">NVMe/NIC</span>
-        <span class="tag">Liquid Cooling</span>
-        <span class="tag">GPU Topology</span>
-      </div>
-    </div>
-
-    <div class="skill-card reveal" style="--card-accent: #ff2d78;">
-      <div class="skill-card-icon">🐧</div>
-      <div class="skill-card-title">Systems Administration</div>
-      <div class="skill-tags">
-        <span class="tag">Linux (RHEL/Ubuntu)</span>
-        <span class="tag">Windows Server</span>
-        <span class="tag">AD/GPO</span>
-        <span class="tag">Bash Scripting</span>
-        <span class="tag">PowerShell</span>
-        <span class="tag">Asset Tracking</span>
-      </div>
-    </div>
-
-    <div class="skill-card reveal" style="--card-accent: #ffc300;">
-      <div class="skill-card-icon">🌐</div>
-      <div class="skill-card-title">Networking</div>
-      <div class="skill-tags">
-        <span class="tag">TCP/IP</span>
-        <span class="tag">VLANs</span>
-        <span class="tag">Cisco IOS</span>
-        <span class="tag">Wireshark</span>
-        <span class="tag">DHCP/ACL</span>
-        <span class="tag">SSH</span>
-      </div>
-    </div>
-
-    <div class="skill-card reveal" style="--card-accent: #a78bfa;">
-      <div class="skill-card-icon">☁️</div>
-      <div class="skill-card-title">Cloud & Development</div>
-      <div class="skill-tags">
-        <span class="tag">Azure VMs</span>
-        <span class="tag">Python</span>
-        <span class="tag">SQL</span>
-        <span class="tag">HTML/CSS</span>
-        <span class="tag">ReactJS</span>
-        <span class="tag">Git</span>
-        <span class="tag">JavaScript</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="tech-strip reveal">
-    <div class="tech-chip"><div class="tech-chip-dot"></div>Linux</div>
-    <div class="tech-chip"><div class="tech-chip-dot" style="background:var(--magenta)"></div>HTML/CSS</div>
-    <div class="tech-chip"><div class="tech-chip-dot" style="background:#61DAFB"></div>ReactJS</div>
-    <div class="tech-chip"><div class="tech-chip-dot" style="background:#f0db4f"></div>JavaScript</div>
-    <div class="tech-chip"><div class="tech-chip-dot" style="background:#336791"></div>SQL</div>
-    <div class="tech-chip"><div class="tech-chip-dot" style="background:#4EAA25"></div>Bash</div>
-    <div class="tech-chip"><div class="tech-chip-dot" style="background:#3776AB"></div>Python</div>
-    <div class="tech-chip"><div class="tech-chip-dot" style="background:#0078d4"></div>Azure</div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- Education & Certs -->
-<section id="education">
-  <p class="section-label reveal">Credentials</p>
-  <h2 class="section-title reveal">Education & <em>Certifications</em></h2>
-
-  <div class="edu-grid reveal">
-    <div class="edu-card">
-      <div class="edu-degree">B.S. Cybersecurity Management</div>
-      <div class="edu-school">Northwood University Midland, MI</div>
-      <div class="edu-date">Graduated December 2025</div>
-    </div>
-    <div class="edu-card">
-      <div class="edu-degree">A.S. Computer Science</div>
-      <div class="edu-school">Richland College — Dallas, TX</div>
-      <div class="edu-date">Completed March 2021</div>
-    </div>
-  </div>
-
-  <div style="margin-top: 3.2rem;">
-    <div class="cert-grid reveal">
-      <div class="cert-card">
-        <div class="cert-icon">🏅</div>
-        <div class="cert-name">Google IT Support Professional</div>
-        <span class="cert-status earned">✓ Earned</span>
-      </div>
-      <div class="cert-card">
-        <div class="cert-icon">🏅</div>
-        <div class="cert-name">IT Professional Certificate</div>
-        <span class="cert-status earned">✓ Earned</span>
-      </div>
-      <div class="cert-card">
-        <div class="cert-icon">⏳</div>
-        <div class="cert-name">CompTIA A+</div>
-        <span class="cert-status progress">In Progress</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- Contact -->
-<section id="contact">
-  <p class="section-label reveal">Get In Touch</p>
-  <h2 class="section-title reveal">Let's <em>Connect</em></h2>
-
-  <div class="contact-wrapper">
-    <div class="contact-info reveal">
-      <h3>Open to New Opportunities</h3>
-      <p>Whether you have a role in IT infrastructure, cybersecurity, or web development or just want to talk tech my inbox is always open.</p>
-      <div class="contact-links">
-        <a class="contact-link" href="mailto:michael_herrera00@yahoo.com">
-          <span class="contact-link-icon">✉️</span>
-          michael_herrera00@yahoo.com
-        </a>
-        <a class="contact-link" href="tel:+14695855199">
-          <span class="contact-link-icon">📞</span>
-          (469) 585-5199
-        </a>
-        <a class="contact-link" href="https://www.linkedin.com/in/michael-herrera-7b13641a0/" target="_blank">
-          <span class="contact-link-icon">💼</span>
-          linkedin.com/in/michael-herrera-7b13641a0
-        </a>
-        <a class="contact-link" href="https://twitter.com/dark3stVal" target="_blank">
-          <span class="contact-link-icon">𝕏</span>
-          @dark3stVal
-        </a>
-      </div>
-    </div>
-
-    <div class="contact-form-wrap reveal">
-      <div class="form-title">&gt; send_message.sh</div>
-      <form action="https://formspree.io/f/xldwvkwo" method="POST" id="contact-form">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="name">FULL NAME</label>
-            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
-          </div>
-          <div class="form-group">
-            <label for="email">EMAIL</label>
-            <input type="email" id="email" name="email" placeholder="jane@company.com" required />
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="subject">SUBJECT</label>
-          <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Collaboration" />
-        </div>
-        <div class="form-group">
-          <label for="message">MESSAGE</label>
-          <textarea id="message" name="message" placeholder="Tell me about the opportunity..." required></textarea>
-        </div>
-        <button class="btn-send" type="submit"><span>SEND MESSAGE ↗</span></button>
+      <form class="prompt" id="prompt" hidden>
+        <input aria-label="Type a command" placeholder="type help" autocomplete="off" autocapitalize="none" spellcheck="false" />
       </form>
     </div>
-  </div>
-</section>
+  </section>
+  <img class="portrait" src="portrait.webp" width="1448" height="1086" alt="Michael Herrera, smiling, in glasses and a black suit" fetchpriority="high" />
+</main>
 
-<!-- Footer -->
 <footer>
-  <span>© 2026 Michael Herrera. All rights reserved.</span>
-  <span style="color:var(--border);">Built with HTML · CSS · JS</span>
-  <span>Dallas, TX 🌆</span>
+  <div>
+    <p>© 2027 Michael Herrera</p>
+    <nav aria-label="Previous and next page">
+      <a class="next" href="work.html">Work</a>
+    </nav>
+    <p class="links">
+      <a href="https://github.com/businessmichaelh">GitHub</a>
+      <a href="https://www.linkedin.com/in/michael-herrera-7b13641a0/">LinkedIn</a>
+      <a href="mailto:michael_herrera00@yahoo.com">Email</a>
+    </p>
+  </div>
 </footer>
 
-<!-- Resume Modal -->
-<div id="modal">
-  <div class="modal-inner">
-    <div class="modal-header">
-      <span>Michael_Herrera_2026.pdf</span>
-      <button class="modal-close" id="closeModal">✕</button>
-    </div>
-    <img src="Michael Herrera 2026.png" class="resume-img" alt="Michael Herrera Resume" />
-    <a href="Michael Herrera 2026.pdf" download class="modal-download">
-      ⬇ Download Resume (PDF)
-    </a>
+<dialog id="resume" aria-label="Resume">
+  <div class="resume-bar">
+    <a class="button" href="Michael Herrera 2026.pdf" download>Download PDF</a>
+    <form method="dialog"><button class="button quiet">Close</button></form>
   </div>
-</div>
+  <img src="Michael Herrera 2026.png" alt="Michael Herrera’s resume. The PDF download has the same content as text." loading="lazy" />
+</dialog>
 
 <script src="scripts.js"></script>
 </body>
